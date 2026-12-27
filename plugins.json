@@ -1,0 +1,42 @@
+[
+  {
+    "id": "gog",
+    "name": "GOG",
+    "description": {"en": "Adds the games you own on GOG to your library.", "ja": "GOG の所有ゲームをライブラリに追加。"},
+    "author": "ruruthegeek",
+    "github": "https://github.com/rurutheGeek/ikki-plugin-gog",
+    "ikki": "0.1.34"
+  },
+  {
+    "id": "epic",
+    "name": "Epic Games",
+    "description": {"en": "Adds the games you own on the Epic Games Store to your library.", "ja": "Epic Games ストアの所有ゲームをライブラリに追加。"},
+    "author": "ruruthegeek",
+    "github": "https://github.com/rurutheGeek/ikki-plugin-epic",
+    "ikki": "0.1.34"
+  },
+  {
+    "id": "steam",
+    "name": "Steam",
+    "description": {"en": "Adds the Steam store to the search for games, and the games you own to your library.", "ja": "ゲームの検索に Steam を追加。所有ゲームもライブラリに追加。"},
+    "author": "ruruthegeek",
+    "github": "https://github.com/rurutheGeek/ikki-plugin-steam",
+    "ikki": "0.1.34"
+  },
+  {
+    "id": "fitness",
+    "name": {"en": "Fitness", "ja": "フィットネス"},
+    "description": {"en": "Workouts, templates, exercises and measurements.", "ja": "筋トレと体の測定の記録。"},
+    "author": "ruruthegeek",
+    "github": "https://github.com/rurutheGeek/ikki-plugin-fitness",
+    "ikki": "0.1.34"
+  },
+  {
+    "id": "recommendations",
+    "name": {"en": "Recommendations", "ja": "おすすめ作品"},
+    "description": {"en": "Works you may like, from your ratings and those of others.", "ja": "評価をもとに、好みに合いそうな作品を表示。"},
+    "author": "ruruthegeek",
+    "github": "https://github.com/rurutheGeek/ikki-plugin-recommendations",
+    "ikki": "0.1.34"
+  }
+]
